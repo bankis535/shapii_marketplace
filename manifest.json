@@ -1,11 +1,10 @@
 {
-  "name": "SHAPII Delivery",
+  "name": "SHAPII",
   "short_name": "SHAPII",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ee4d2d",
+  "background_color": "#060913",
+  "theme_color": "#060913",
   "icons": [
     {
       "src": "logo.png",
